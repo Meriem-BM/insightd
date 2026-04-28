@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+
+# Coverage / pytest
+.coverage
+htmlcov/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Eval results
+evals/results/*.json
+!evals/results/.gitkeep
+
+# Postgres data (if running outside docker)
+postgres-data/
