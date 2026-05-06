@@ -1,0 +1,10 @@
+{"question": "What were the primary causes of the 2022 Terra Luna collapse?", "expected_topics": ["UST depeg", "death spiral", "Anchor Protocol", "algorithmic stablecoin"], "expected_sources_min": 3, "difficulty": "medium"}
+{"question": "How does Anthropic's Constitutional AI approach differ from RLHF?", "expected_topics": ["constitution", "AI feedback", "RLHF", "harmlessness"], "expected_sources_min": 2, "difficulty": "hard"}
+{"question": "What are the main differences between MCP and OpenAPI for LLM tool integration?", "expected_topics": ["Model Context Protocol", "OpenAPI", "tool", "schema"], "expected_sources_min": 2, "difficulty": "medium"}
+{"question": "Why did the FTX exchange collapse in November 2022?", "expected_topics": ["Alameda", "FTT", "liquidity", "balance sheet", "Sam Bankman-Fried"], "expected_sources_min": 3, "difficulty": "easy"}
+{"question": "How does pgvector's IVFFlat index work and when should you tune the lists parameter?", "expected_topics": ["IVFFlat", "centroid", "recall", "lists"], "expected_sources_min": 2, "difficulty": "hard"}
+{"question": "What is prompt caching in the Anthropic API and what are the cost benefits?", "expected_topics": ["cache_control", "ephemeral", "prefix", "cost"], "expected_sources_min": 2, "difficulty": "easy"}
+{"question": "What are the key architectural differences between LangGraph and CrewAI?", "expected_topics": ["state", "graph", "agent", "orchestration"], "expected_sources_min": 2, "difficulty": "medium"}
+{"question": "How does Solana's Proof of History (PoH) differ from traditional consensus mechanisms?", "expected_topics": ["timestamp", "verifiable delay", "leader", "throughput"], "expected_sources_min": 2, "difficulty": "medium"}
+{"question": "What were the main takeaways from the 2024 Crowdstrike outage?", "expected_topics": ["Falcon", "kernel", "channel file", "Windows"], "expected_sources_min": 3, "difficulty": "easy"}
+{"question": "How do Voyage AI's embeddings compare to OpenAI's text-embedding-3-large for retrieval?", "expected_topics": ["MTEB", "retrieval", "voyage", "embedding"], "expected_sources_min": 2, "difficulty": "medium"}
